@@ -1,0 +1,52 @@
+[
+  {
+    "question": "King of the jungle",
+    "answer": "LION",
+    "hint": "A big cat with a majestic mane"
+  },
+  {
+    "question": "A black and white bear that eats bamboo",
+    "answer": "PANDA",
+    "hint": "Famous in China and cute"
+  },
+  {
+    "question": "A large marine mammal known for its intelligence",
+    "answer": "DOLPHIN",
+    "hint": "Often performs tricks in aquariums"
+  },
+  {
+    "question": "A striped horse-like animal",
+    "answer": "ZEBRA",
+    "hint": "Has black and white stripes"
+  },
+  {
+    "question": "A bird that cannot fly but can swim",
+    "answer": "PENGUIN",
+    "hint": "Lives mostly in Antarctica"
+  },
+  {
+    "question": "A slow-moving animal with a shell on its back",
+    "answer": "TURTLE",
+    "hint": "Can live in water or on land"
+  },
+  {
+    "question": "A big cat that roars in the jungle",
+    "answer": "TIGER",
+    "hint": "Has orange fur with black stripes"
+  },
+  {
+    "question": "A domestic animal that barks",
+    "answer": "DOG",
+    "hint": "Man's best friend"
+  },
+  {
+    "question": "A large mammal with tusks and a trunk",
+    "answer": "ELEPHANT",
+    "hint": "The largest land animal"
+  },
+  {
+    "question": "A bird that can mimic human speech",
+    "answer": "PARROT",
+    "hint": "Colorful feathers and talkative"
+  }
+]

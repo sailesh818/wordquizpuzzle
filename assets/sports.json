@@ -1,0 +1,52 @@
+[
+  {
+    "question": "A sport played with a round ball and a hoop",
+    "answer": "BASKETBALL",
+    "hint": "Players shoot into a hoop"
+  },
+  {
+    "question": "The sport where players use a racket to hit a shuttlecock",
+    "answer": "BADMINTON",
+    "hint": "Played indoors and requires quick reflexes"
+  },
+  {
+    "question": "A game played on ice with sticks and a puck",
+    "answer": "ICEHOCKEY",
+    "hint": "Popular in Canada and cold countries"
+  },
+  {
+    "question": "A sport where players kick a ball to score a goal",
+    "answer": "SOCCER",
+    "hint": "Known as football in most countries"
+  },
+  {
+    "question": "A race where participants swim, bike, and run",
+    "answer": "TRIATHLON",
+    "hint": "Endurance sport combining three activities"
+  },
+  {
+    "question": "A sport where players hit a ball over a net with their hands",
+    "answer": "VOLLEYBALL",
+    "hint": "Commonly played on sand or indoor courts"
+  },
+  {
+    "question": "The Olympic sport where athletes lift heavy weights",
+    "answer": "WEIGHTLIFTING",
+    "hint": "Test of strength"
+  },
+  {
+    "question": "A sport played on a table with paddles and a small ball",
+    "answer": "TABLETENNIS",
+    "hint": "Also called ping pong"
+  },
+  {
+    "question": "The sport of sliding stones on ice towards a target",
+    "answer": "CURLING",
+    "hint": "Players sweep ice in front of the stone"
+  },
+  {
+    "question": "A race around a track using spikes on shoes",
+    "answer": "RUNNING",
+    "hint": "Fastest athlete wins"
+  }
+]

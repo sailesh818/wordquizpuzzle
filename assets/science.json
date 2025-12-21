@@ -1,0 +1,52 @@
+[
+  {
+    "question": "The force that pulls objects toward Earth",
+    "answer": "GRAVITY",
+    "hint": "Keeps you on the ground"
+  },
+  {
+    "question": "H2O is the chemical formula for",
+    "answer": "WATER",
+    "hint": "Covers most of Earth’s surface"
+  },
+  {
+    "question": "The center of an atom",
+    "answer": "NUCLEUS",
+    "hint": "Contains protons and neutrons"
+  },
+  {
+    "question": "The planet known as the Red Planet",
+    "answer": "MARS",
+    "hint": "Fourth planet from the Sun"
+  },
+  {
+    "question": "The gas humans need to breathe",
+    "answer": "OXYGEN",
+    "hint": "Makes up about 21% of Earth's atmosphere"
+  },
+  {
+    "question": "The organ that pumps blood in the body",
+    "answer": "HEART",
+    "hint": "A vital muscle in the chest"
+  },
+  {
+    "question": "Light travels faster than sound. True or False?",
+    "answer": "TRUE",
+    "hint": "Think lightning and thunder"
+  },
+  {
+    "question": "The process plants use to make food from sunlight",
+    "answer": "PHOTOSYNTHESIS",
+    "hint": "Chlorophyll is involved"
+  },
+  {
+    "question": "The smallest unit of life",
+    "answer": "CELL",
+    "hint": "Building block of all living things"
+  },
+  {
+    "question": "The natural satellite of Earth",
+    "answer": "MOON",
+    "hint": "Shines at night"
+  }
+]

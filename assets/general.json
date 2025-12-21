@@ -1,0 +1,27 @@
+[
+  {
+    "question": "A fruit that is yellow",
+    "answer": "BANANA",
+    "hint": "It is long and monkeys love it"
+  },
+  {
+    "question": "Largest land animal",
+    "answer": "ELEPHANT",
+    "hint": "Has a trunk"
+  },
+  {
+    "question": "A shape with three sides",
+    "answer": "TRIANGLE",
+    "hint": "Has 3 angles"
+  },
+  {
+    "question": "The color of the sky",
+    "answer": "BLUE",
+    "hint": "It’s the same as the ocean"
+  },
+  {
+    "question": "Opposite of hot",
+    "answer": "COLD",
+    "hint": "You feel it in winter"
+  }
+]

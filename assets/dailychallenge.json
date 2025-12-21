@@ -1,0 +1,52 @@
+[
+  {
+    "question": "The tallest animal on land",
+    "answer": "GIRAFFE",
+    "hint": "Has a very long neck and eats leaves from tall trees"
+  },
+  {
+    "question": "A nocturnal bird known for its hooting sound",
+    "answer": "OWL",
+    "hint": "Often associated with wisdom"
+  },
+  {
+    "question": "A small animal that curls into a ball when scared",
+    "answer": "HEDGEHOG",
+    "hint": "Covered in sharp spines"
+  },
+  {
+    "question": "A sea creature with eight arms",
+    "answer": "OCTOPUS",
+    "hint": "Very intelligent and can change color"
+  },
+  {
+    "question": "A fast-running bird that cannot fly",
+    "answer": "OSTRICH",
+    "hint": "The largest bird in the world"
+  },
+  {
+    "question": "A mammal that can fly",
+    "answer": "BAT",
+    "hint": "Uses echolocation to navigate at night"
+  },
+  {
+    "question": "A farm animal that gives us milk",
+    "answer": "COW",
+    "hint": "Says 'moo'"
+  },
+  {
+    "question": "A reptile that changes its skin color",
+    "answer": "CHAMELEON",
+    "hint": "Blends in with its surroundings"
+  },
+  {
+    "question": "A marine animal with a hard shell and claws",
+    "answer": "CRAB",
+    "hint": "Walks sideways on the beach"
+  },
+  {
+    "question": "An animal known for building dams",
+    "answer": "BEAVER",
+    "hint": "Has strong teeth for cutting wood"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "question": "The planet closest to the Sun",
+    "answer": "MERCURY",
+    "hint": "Named after a Roman god"
+  },
+  {
+    "question": "Our galaxy",
+    "answer": "MILKYWAY",
+    "hint": "It contains our solar system"
+  },
+  {
+    "question": "The red planet",
+    "answer": "MARS",
+    "hint": "Has two moons named Phobos and Deimos"
+  },
+  {
+    "question": "A huge ball of burning gas in the sky",
+    "answer": "SUN",
+    "hint": "Provides light and heat to Earth"
+  },
+  {
+    "question": "The planet known for its rings",
+    "answer": "SATURN",
+    "hint": "Sixth planet from the Sun"
+  }
+]
